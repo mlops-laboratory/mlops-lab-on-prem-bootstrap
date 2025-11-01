@@ -1,0 +1,9 @@
+container_manager: containerd
+kube_network_plugin: calico
+kube_version: 1.30.0
+kubeconfig_localhost: true
+
+apiserver_loadbalancer_domain_name: api.lab
+loadbalancer_apiserver: false
+supplementary_addresses_in_ssl_keys:
+  - api.lab

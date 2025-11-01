@@ -1,0 +1,14 @@
+all:
+  hosts:
+    cp1: { ansible_host: 10.51.48.115, ip: 10.51.48.115 }
+    w1:  { ansible_host: 10.51.48.231,  ip: 10.51.48.231 }
+    w2:  { ansible_host: 10.51.48.211,  ip: 10.51.48.211 }
+  children:
+    kube_control_plane:
+      hosts: { cp1: {} }
+    kube_node:
+      hosts: { w1: {}, w2: {} }
+    etcd:
+      hosts: { cp1: {} }
+    k8s_cluster:
+      children: { kube_control_plane: {}, kube_node: {} }
