@@ -1,8 +1,8 @@
 all:
   hosts:
-    cp1: { ansible_host: 10.51.48.115, ip: 10.51.48.115 }
-    w1:  { ansible_host: 10.51.48.231,  ip: 10.51.48.231 }
-    w2:  { ansible_host: 10.51.48.211,  ip: 10.51.48.211 }
+    cp1: { ansible_host: 10.51.48.97, ip: 10.51.48.97 }
+    w1:  { ansible_host: 10.51.48.5,  ip: 10.51.48.5 }
+    w2:  { ansible_host: 10.51.48.248,  ip: 10.51.48.248 }
   children:
     kube_control_plane:
       hosts: { cp1: {} }

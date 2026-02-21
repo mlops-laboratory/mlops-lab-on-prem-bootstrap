@@ -4,6 +4,10 @@ kube_version: 1.30.0
 kubeconfig_localhost: true
 
 apiserver_loadbalancer_domain_name: api.lab
-loadbalancer_apiserver: false
+loadbalancer_apiserver:
+  enable: true
+  address: 10.51.48.102   # lb1 IP
+  port: 6443
+  
 supplementary_addresses_in_ssl_keys:
   - api.lab
